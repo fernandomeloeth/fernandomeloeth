@@ -1,16 +1,17 @@
 # Fernando Melo 👋
 
-Estudante de Engenharia de Software, no 4º semestre e em transição para a área de tecnologia.
+Estudante de Engenharia de Software no 4º semestre, com foco em desenvolvimento Front-End e Back-End, interfaces modernas e soluções digitais.
 
-Formado em Administração e MBA em Gestão Pública, combinando experiência profissional, pensamento analítico e resolução de problemas com desenvolvimento de soluções digitais.
+Formado em Administração e MBA em Gestão Pública, combinando experiência profissional, pensamento analítico e resolução de problemas.
 
 ---
 
 ## 🚀 Sobre mim
 
 - 🎓 Estudante de Engenharia de Software
-- 💻 HTML, CSS e JavaScript
-- 🧠 Perfil analítico e foco em resolução de problemas
+- 💻 Foco em desenvolvimento Front-End e Back-End
+- 🚀 Interesse em SaaS, IA e Web3
+- 🧠 Perfil analítico e resolução de problemas
 - 🤝 Trabalho em equipe e aprendizado contínuo
 
 ---
@@ -34,27 +35,43 @@ Plataforma de saúde mental com foco em acessibilidade e impacto social.
 
 🏆 Finalista — Startup Experience | Estácio de Sá
 
+- Desenvolvimento de protótipo no Figma
+- Estruturação da interface focada em usabilidade
+- Definição de fluxos e funcionalidades da aplicação
+
+---
+
 ### Zenora
-Sistema SaaS para psicólogos e clínicas.
-Em desenvolvimento.
+Sistema SaaS para psicólogos e clínicas, focado em agendamentos, gestão financeira e automação de atendimentos.
 
 - Agendamentos online
 - Gestão financeira
 - Pagamentos integrados
 - Relatórios e automações
+- Interface responsiva e moderna
+
+🚧 Projeto em desenvolvimento
 
 ---
 
 ## 💻 Tecnologias
 
-- HTML5
-- CSS3
-- JavaScript
-- React
-- Next.js
-- Tailwind CSS
-- Git & GitHub
-- Figma
+### Front-End
+HTML5 • CSS3 • JavaScript • React • Next.js • Tailwind CSS
+
+### Ferramentas
+Git • GitHub • Figma • VS Code
+
+---
+
+## 📚 Atualmente estudando
+
+- React e Next.js
+- Interfaces responsivas
+- Integração Front-End
+- UI/UX
+- Inteligência Artificial
+- Web3
 
 ---
 
@@ -72,3 +89,7 @@ https://linkedin.com/in/fernando-melo-eth
 ---
 
 📍 Osasco — SP
+
+---
+
+Sempre aprendendo, criando e evoluindo através da tecnologia.
